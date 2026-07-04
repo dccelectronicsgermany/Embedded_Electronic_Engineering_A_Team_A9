@@ -47,7 +47,7 @@ Concepts:
 - Queuing Theory (M/M/1 and M/M/2)
 - Vehicular Communication
 - Traffic Flow Simulation
-- 
+
 Queuing Theory Model:
 
 The project uses M/M/1 and M/M/2 queue models to analyze traffic flow, waiting time, queue length, and congestion in autonomous vehicle intersections.
